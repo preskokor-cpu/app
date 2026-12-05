@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+jadwal_mingguan.json
+/app/
