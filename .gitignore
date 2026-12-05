@@ -1,4 +1,6 @@
 __pycache__/
+.venv/
 *.py[cod]
+*.tmp
 jadwal_mingguan.json
 /app/
